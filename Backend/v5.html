@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTTP and Backend Interview Preparation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            color: #00698f;
+        }
+        h2 {
+            color: #0086b3;
+        }
+        p {
+            text-indent: 20px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>HTTP Protocol and Backend Interview Preparation</h1>
+
+    <h2>Statelessness and Client-Server Model</h2>
+    <p>The HTTP protocol is based on two main ideas: statelessness and client-server model. Statelessness means that the server has no memory of past interactions, and each HTTP request carries all the necessary information for the server to process it.</p>
+    <p>The client-server model is a typical HTTP request flow where there is a client (usually a web browser or an application) and a server. The client initiates communication by sending a request to the server, and the server responds with the appropriate response.</p>
+
+    <h2>HTTP Messages</h2>
+    <p>HTTP messages are the foundation of the HTTP protocol. There are two types of HTTP messages: request messages and response messages. A request message is sent by the client to the server, and a response message is sent by the server to the client.</p>
+    <p>A request message consists of a request method, resource URL, HTTP version, headers, and a body. A response message consists of an HTTP version, status code, headers, and a body.</p>
+
+    <h2>HTTP Headers</h2>
+    <p>HTTP headers are key-value pairs that provide additional information about the request or response. There are several types of headers, including:</p>
+    <ul>
+        <li>Request headers: sent by the client to the server to provide information about the request.</li>
+        <li>General headers: used in both requests and responses to provide metadata about the message.</li>
+        <li>Representation headers: deal with the representation of the resource being transmitted.</li>
+        <li>Security headers: used to enhance the security of the request and response.</li>
+    </ul>
+
+    <h2>HTTP Methods</h2>
+    <p>HTTP methods exist to represent different kinds of actions that a client can request on a server. The most common HTTP methods are:</p>
+    <ul>
+        <li>GET: retrieve data from the server.</li>
+        <li>POST: create data on the server.</li>
+        <li>PUT: update data on the server.</li>
+        <li>DELETE: delete data on the server.</li>
+    </ul>
+
+    <h2>Response Codes</h2>
+    <p>HTTP response codes exist to communicate the result of a request in a standardized way. Response codes are three-digit numbers that indicate the outcome of a request.</p>
+    <p>The most common response codes are:</p>
+    <ul>
+        <li>200: OK, the request was successful.</li>
+        <li>201: Created, a new resource was created.</li>
+        <li>204: No Content, the request was successful but there is no content.</li>
+        <li>400: Bad Request, the request was invalid.</li>
+        <li>401: Unauthorized, the client is not authenticated.</li>
+        <li>403: Forbidden, the client does not have access to the resource.</li>
+        <li>404: Not Found, the resource was not found.</li>
+        <li>500: Internal Server Error, an unexpected error occurred on the server.</li>
+    </ul>
+
+    <h2>CORS and Pre-flight Requests</h2>
+    <p>CORS (Cross-Origin Resource Sharing) is a security mechanism that allows web pages to make requests to a different domain than the one serving the web page.</p>
+    <p>Pre-flight requests are used to determine if a request is allowed to be made. The browser sends an OPTIONS request to the server to determine if the request is allowed.</p>
+
+    <h2>HTTP Caching</h2>
+    <p>HTTP caching is a technique to store copies of responses for reuse, reducing the need to repeated requests to the server.</p>
+    <p>The server responds with a Cache-Control header to indicate how long the response can be cached.</p>
+
+    <h2>Content Negotiation</h2>
+    <p>Content negotiation is a mechanism that allows clients and servers to agree on the best format to exchange data.</p>
+    <p>The client can indicate its preferred format using the Accept header, and the server responds with a compatible format.</p>
+
+    <h2>HTTP Compression</h2>
+    <p>HTTP compression is used to reduce the size of responses, making them faster to transmit.</p>
+    <p>The server compresses the response using a format like gzip, and the client decompresses it.</p>
+
+    <h2>Keep-Alive and Persistent Connections</h2>
+    <p>Keep-Alive is a mechanism that allows a single TCP connection to be reused for multiple requests and responses.</p>
+    <p>Persistent connections are enabled by default in HTTP 1.1, and the Connection: Keep-Alive header is used to explicitly ask the server to keep the connection open.</p>
+
+    <h2>Handling Large Requests and Responses</h2>
+    <p>Multi-part requests are used to send large files to the server.</p>
+    <p>Chunked transfer encoding is used to send large responses to the client in chunks.</p>
+
+    <h2>SSL/TLS and HTTPS</h2>
+    <p>SSL/TLS are encryption protocols used to secure communications between clients and servers.</p>
+    <p>HTTPS is HTTP over TLS, and it provides a secure way to communicate between clients and servers.</p>
+</body>
+</html>
